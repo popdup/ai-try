@@ -1,0 +1,22 @@
+.filters {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 1.25rem;
+}
+
+.filterBtn {
+  padding: 0.5rem 1rem;
+  font-size: 0.875rem;
+  background: var(--surface);
+  color: var(--text-muted);
+}
+
+.filterBtn:hover {
+  color: var(--text);
+  background: var(--surface-hover);
+}
+
+.filterBtn.active {
+  background: var(--accent-soft);
+  color: var(--accent);
+}
